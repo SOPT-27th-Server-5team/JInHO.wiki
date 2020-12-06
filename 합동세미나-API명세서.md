@@ -41,7 +41,7 @@ GET /users
             "phoneNumber": "821072739473",
             "mbti": "INFP",
             "job": "UI/UX Designer",
-            "image": "https://sopt-27-jinho.s3.ap-northeast-2.amazonaws.com/images/weare/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%AB.jpg"
+            "image": "https://sopt-27-jinho.s3.ap-northeast-2.amazonaws.com/images/weare/%25E1%2584%258C%25E1%2585%25A5%25E1%2586%25BC%25E1%2584%258B%25E1%2585%25B5%25E1%2586%25AB.jpg"
         },
         {
             "id": 3,
@@ -61,7 +61,7 @@ GET /users
             "phoneNumber": "821066538889",
             "mbti": "ISTJ",
             "job": "UX Designer",
-            "image": "https://sopt-27-jinho.s3.ap-northeast-2.amazonaws.com/images/weare/%E1%84%8C%E1%85%A2%E1%84%86%E1%85%B5%E1%86%AB.jpg"
+            "image": "https://sopt-27-jinho.s3.ap-northeast-2.amazonaws.com/images/weare/%25E1%2584%258C%25E1%2585%25A2%25E1%2584%2586%25E1%2585%25B5%25E1%2586%25AB.jpg"
         },
         {
             "id": 5,
@@ -71,7 +71,7 @@ GET /users
             "phoneNumber": "821022839948",
             "mbti": "ESTJ",
             "job": "Visual Director",
-            "image": "https://sopt-27-jinho.s3.ap-northeast-2.amazonaws.com/images/weare/%25E1%2584%2589%25E1%2585%25A6%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25B7.jpg"
+            "image": "https://sopt-27-jinho.s3.ap-northeast-2.amazonaws.com/images/weare/%25E1%2584%2592%25E1%2585%25A9%25E1%2584%258C%25E1%2585%25AE%25E1%2586%25AB.jpg"
         },
         {
             "id": 6,
